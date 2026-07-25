@@ -1,0 +1,56 @@
+Exception occurred while accessing MyAccountPage locator.isVisible: Error: strict mode violation: locator('h2:nth-child(1)') resolved to 2 elements:
+    1) <h2>New Customer</h2> aka getByRole('heading', { name: 'New Customer' })
+    2) <h2>Returning Customer</h2> aka getByRole('heading', { name: 'Returning Customer' })
+
+Call log:
+    - checking visibility of locator('h2:nth-child(1)')
+
+    at MyAccountPage.loggedInValidation (C:\opencartplaywright\pages\MyAccountPage.ts:24:55)
+    at C:\opencartplaywright\tests\Logout.spec.ts:58:30 {
+  log: [ "    - checking visibility of locator('h2:nth-child(1)')" ],
+  Symbol(step): {
+    location: {
+      file: 'C:\\opencartplaywright\\pages\\MyAccountPage.ts',
+      line: 24,
+      column: 55,
+      function: 'MyAccountPage.loggedInValidation'
+    },
+    category: 'pw:api',
+    title: "Is visible locator('h2:nth-child(1)')",
+    apiName: 'locator.isVisible',
+    params: { selector: 'h2:nth-child(1)', strict: true },
+    group: 'getter',
+    stepId: 'pw:api@40',
+    boxedStack: undefined,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [TestInfoImpl],
+      _stepId: 'pw:api@40',
+      _title: "Is visible locator('h2:nth-child(1)')",
+      _parentStep: undefined,
+      skip: [Function (anonymous)]
+    },
+    complete: [Function: complete],
+    endWallTime: 1784447564965,
+    error: {
+      message: "Error: locator.isVisible: Error: strict mode violation: locator('h2:nth-child(1)') resolved to 2 elements:\n" +
+        "    1) <h2>New Customer</h2> aka getByRole('heading', { name: 'New Customer' })\n" +
+        "    2) <h2>Returning Customer</h2> aka getByRole('heading', { name: 'Returning Customer' })\n" +
+        '\n' +
+        'Call log:\n' +
+        "\x1B[2m    - checking visibility of locator('h2:nth-child(1)')\x1B[22m\n",
+      stack: "Error: locator.isVisible: Error: strict mode violation: locator('h2:nth-child(1)') resolved to 2 elements:\n" +
+        "    1) <h2>New Customer</h2> aka getByRole('heading', { name: 'New Customer' })\n" +
+        "    2) <h2>Returning Customer</h2> aka getByRole('heading', { name: 'Returning Customer' })\n" +
+        '\n' +
+        'Call log:\n' +
+        "\x1B[2m    - checking visibility of locator('h2:nth-child(1)')\x1B[22m\n" +
+        '\n' +
+        '    at MyAccountPage.loggedInValidation (C:\\opencartplaywright\\pages\\MyAccountPage.ts:24:55)\n' +
+        '    at C:\\opencartplaywright\\tests\\Logout.spec.ts:58:30',
+      cause: undefined
+    }
+  }
+}
